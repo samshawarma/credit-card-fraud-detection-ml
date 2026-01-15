@@ -1,0 +1,5 @@
+venv/
+__psyache__/
+*.pkl
+*.csv
+.ipynb_checkpoints/
